@@ -116,8 +116,12 @@ STEP-14: Extrude the Circular Feature
 
 INPUT
 
-OUTPUT
 <img width="1048" height="746" alt="Screenshot 2026-12-06 180049" src="https://github.com/user-attachments/assets/e84cbe68-544e-4928-b333-8790b6b4a8f3" />
+
+OUTPUT
+
+<img width="724" height="680" alt="Screenshot 2026-12-08 181519" src="https://github.com/user-attachments/assets/002ec799-e085-4461-ae49-986316e3652b" />
+
 RESULT
 
 Thus, the three-dimensional solid model was successfully created from the given isometric drawing using the sketching and extrusion features of Autodesk Fusion 360.
